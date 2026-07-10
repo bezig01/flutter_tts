@@ -1,5 +1,12 @@
 # ChangeLog
 
+## 4.3.0
+
+### Features
+
+- **iOS:** Add Swift Package Manager support
+- **Android:** Migrate to built-in Kotlin (remove `kotlin-android` plugin, use `kotlin { compilerOptions {} }`)
+
 ## 4.2.5
 
 ### Fixes
